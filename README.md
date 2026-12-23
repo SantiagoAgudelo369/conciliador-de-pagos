@@ -43,6 +43,6 @@ python3 -m unittest discover -s tests
 
 Python 3.11 o más nuevo, sin instalar nada.
 
-Lo escribo con Claude Code: yo defino qué tiene que pasar, lo pruebo y respondo por lo que publico. Licencia MIT.
+Lo mantengo y respondo por lo que publico. Licencia MIT.
 
 *English: matches invoices against a bank statement, including split, grouped and partial payments. Amount-only matches are flagged for a person, never auto-closed.*
